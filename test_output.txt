@@ -1,0 +1,29 @@
+PASS  every rule count equals the number of planted problems
+PASS  no rule fired that was not planted
+PASS  exact duplicates dropped = 12
+PASS  rows add up: in = clean + rejected + duplicates
+PASS  fixes counted: 60 text, 12 thousands, 10 date formats, 18 defaults
+PASS  clean amounts are numbers, quantities are whole numbers
+PASS  clean dates are real dates inside 2026
+PASS  no missing values left in required columns
+PASS  status values are only Paid, Pending or Refunded
+PASS  order_id is unique in the clean data
+PASS  every rejected row has a reason and a row number
+PASS  re-running on clean output rejects and drops nothing
+PASS  re-running on clean output changes nothing
+PASS  header-only file: no crash, zero rows
+PASS  missing columns raise a clear error that names them
+PASS  a file where every row is bad: all rejected, none lost
+PASS  columns in a different order still work
+PASS  extra columns do not break the run
+PASS  spaces around header names are tolerated
+PASS  email lowercased, name and status title-cased, 1,200.50 read as 1200.5
+PASS  ambiguous date 03/04/2026 is rejected, not guessed
+PASS  a quantity like 2.5 is rejected as not whole
+PASS  unicode names are kept
+PASS  two identical rows: one kept, one dropped as duplicate
+PASS  same ID with different values: both held back for review
+PASS  two blank IDs are 'missing', not 'duplicate key'
+PASS  a second dataset and schema work with no code changes
+
+27 of 27 tests passed

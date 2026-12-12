@@ -1,0 +1,501 @@
+order_id,customer_name,customer_email,order_date,quantity,amount,status,city
+1131,John Das,john.das130@example.com,2026-07-21,1,-250.00,Paid,Mumbai
+1292,  SANA DAS ,sana.das291@example.com,2026-06-11,4,1240.35,Paid,Pune
+1038,Sana Mehta,sana.mehta37@example.com,2026-07-15,1,1229.42,Paid,Bengaluru
+1240,John Das,john.das239@example.com,2026-12-02,1,1057.38,Paid,Delhi
+1192,John Khan,john.khan191@example.com,2026-07-02,1,1449.48,Paid,Pune
+1421,Divya Iyer,divya.iyer420@example.com,2026-10-13,6,696.94,Refunded,Mumbai
+1324,Kumar Reddy,two words@x.com,2026-03-29,7,366.53,Refunded,Pune
+1028,Meena Mehta,meena.mehta27@example.com,2026-12-10,1,1911.10,Paid,Mumbai
+1212,Arjun Singh,arjun.singh211@example.com,2026-06-17,2,633.24,Pending,Delhi
+1327,Imran Iyer,imran.iyer326@example.com,2026-08-01,1,1378.09,Pending,Mumbai
+1171,Arjun Reddy,arjun.reddy170@example.com,2026-10-27,5,1268.18,Pending,Chennai
+1154,John Singh,john.singh153@example.com,2026-04-06,2,3145.90,Paid,Chennai
+1242,Imran Reddy,imran.reddy241@example.com,2026-08-17,2,"1,500.00",Paid,Delhi
+1322,Meena Rao,meena.rao321@example.com,2026-11-03,5,885.58,Paid,Delhi
+1425,Meena Nair,meena.nair424@example.com,2026-01-23,3,201.57,Shipped,Chennai
+1180,Asha Khan,asha.khan179@example.com,2026-12-30,2,2226.48,Paid,Delhi
+1437,Sana Iyer,sana.iyer436@example.com,2026-01-08,0,2043.69,Paid,Chennai
+1088,John Rao,john.rao87@example.com,2026-02-02,7,566.10,Refunded,Chennai
+1113,  SANA MEHTA ,sana.mehta112@example.com,2026-06-23,3,509.76,Paid,Bengaluru
+1451,Sana Rao,sana.rao450@example.com,2026-04-21,6,1619.83,Refunded,Chennai
+1158,John Khan,john.khan157@example.com,2026-06-16,2,946.98,Paid,Chennai
+1127,Kumar Rao,kumar.rao126@example.com,2026-05-01,4,2179.53, paid,Pune
+1052,John Rao,john.rao51@example.com,2026-10-13,1,541.86,Paid,Mumbai
+1081,Sana Khan,sana.khan80@example.com,2026-01-25,6,1830.47,Pending,Chennai
+1074,Sana Rao,sana.rao73@example.com,2026-04-06,2,882.37,Paid,Bengaluru
+1133,Divya Das,divya.das132@example.com,2026-06-16,5,809.30, paid,Pune
+1205,  PRIYA KHAN ,priya.khan204@example.com,2026-02-25,1,4786.44,Paid,Delhi
+1463,Priya Singh,priya.singh462@example.com,2026-09-15,3,1372.55,Paid,Pune
+1385,Meena Das,meena.das384@example.com,2026-02-27,1,,Pending,Mumbai
+1273,John Iyer,john.iyer272@example.com,2026-07-29,1,-250.00,Refunded,Chennai
+1345,Kumar Khan,,2026-12-28,4,1180.33,Paid,Pune
+1379,Imran Rao,imran.rao378@example.com,2026-04-29,3,845.88,Paid,Mumbai
+1102,Meena Singh,meena.singh101@example.com,2026-10-10,7,850.71,Paid,Pune
+1291,Asha Das,asha.das290@example.com,2026-02-12,1,3034.11,Pending,Chennai
+1197,Ravi Das,,2026-07-25,3,1161.56,Paid,Bengaluru
+1267,Asha Singh,asha.singh266@example.com,2026-05-16,7,686.48,Pending,Chennai
+1358,John Nair,john.nair357@example.com,2026-07-23,4,825.56,Paid,Bengaluru
+1416,Ravi Singh,ravi.singh415@example.com,2026-08-09,2,654.42,Paid,Mumbai
+1314,  ASHA NAIR ,asha.nair313@example.com,2026-06-15,2,2001.19,Paid,Bengaluru
+1269,Asha Nair,asha.nair268@example.com,2026-01-12,7,,Paid,Pune
+1331,Divya Singh,divya.singh330@example.com,2026-03-05,2,4391.18,Pending,Chennai
+1103,Ravi Reddy,ravi.reddy102@example.com,2026-02-28,7,410.21,Shipped,Pune
+1210,Arjun Nair,arjun.nair209@example.com,2026-08-01,4,531.68,Pending,Pune
+1178,Arjun Rao,arjun.rao177@example.com,2026-12-08,7,875.10,Paid,Delhi
+1248,  RAVI DAS ,ravi.das247@example.com,2026-08-29,6,1724.12,Paid,Mumbai
+1145,Imran Singh,imran.singh144@example.com,2026-01-20,0,1450.41,Refunded,Pune
+1137,Meena Mehta,meena.mehta136@example.com,2026-03-26,2,2449.10,Paid,Delhi
+1241,Ravi Singh,ravi.singh240@example.com,2026-02-13,0,788.18,Paid,Delhi
+1409,Imran Mehta,imran.mehta408@example.com,2026-08-10,5,4121.83,Paid,Mumbai
+1058,Sana Iyer,sana.iyer57@example.com,01-Apr-2026,1,842.63,Pending,Bengaluru
+1195,  RAVI REDDY ,ravi.reddy194@example.com,2026-11-08,1,1144.22,Paid,Pune
+1227,Asha Reddy,asha.reddy226@example.com,2026-06-24,5,1656.54,Paid,Delhi
+1190,Imran Singh,imran.singh189@example.com,2026-11-12,7,714.21,Paid,
+1082,Divya Rao,divya.rao81@example.com,2026-06-20,5,2931.24,Pending,Bengaluru
+1112,Meena Rao,meena.rao111@example.com,2026-05-31,3,1545.59,Paid,Chennai
+1135,Asha Das,asha.das134@example.com,2026-01-26,4,1833.49,Paid,Delhi
+1228,Asha Rao,asha.rao227@example.com,2026-09-29,5,TBD,Paid,Mumbai
+1204,Priya Nair,priya.nair203@example.com,2026-09-24,3,1032.07,Paid,Bengaluru
+1335,Sana Singh,sana.singh334@example.com,2026-10-17,4,"1,500.00",Pending,Pune
+1160,Sana Das,sana.das159@example.com,2026-04-14,6,1124.50,Paid,Chennai
+1017,John Khan,john.khan16@example.com,2026-09-11,5,2215.17,Refunded,Chennai
+1015,Kumar Iyer,kumar.iyer14@example.com,2026-06-20,2,1554.81,Pending,Chennai
+1041,Sana Khan,sana.khan40@example.com,2026-12-08,7,834.62,Shipped,Bengaluru
+1211,Arjun Singh,arjun.singh210@example.com,31/02/2026,2,1303.02,Paid,Bengaluru
+1052,John Rao,john.rao51@example.com,2026-10-13,1,541.86,Paid,Mumbai
+1263,Priya Nair,priya.nair262@example.com,2026-05-05,5,,Paid,Mumbai
+1328,Ravi Mehta,ravi.mehta327@example.com,2026-05-17,1,"1,500.00",Refunded,Bengaluru
+1044,Arjun Mehta,arjun.mehta43@example.com,2026-11-28,5,2127.55,Cancelled,Mumbai
+1244,Sana Reddy,sana.reddy243@example.com,2026-07-26,4,1124.98,Paid,Mumbai
+1256,Arjun Iyer,arjun.iyer255@example.com,2026-05-04,6,709.24,Pending,Delhi
+1407,Arjun Iyer,arjun.iyer406@example.com,2026-08-28,7,1065.35,Paid,Pune
+1386,Divya Khan,divya.khan385@example.com,2026-10-16,1,twelve,Paid,Delhi
+1356,Ravi Rao,ravi.rao355@example.com,2026-07-13,2,975.06,Paid,
+1067,Asha Das,asha.das66@example.com,2026-04-04,2,934.09,Paid,Mumbai
+1156,  ARJUN IYER ,arjun.iyer155@example.com,2026-04-22,1,964.57,Paid,Delhi
+1339,  ARJUN DAS ,arjun.das338@example.com,2026-08-08,7,984.01,Paid,Pune
+1297,Meena Khan,meena.khan296@example.com,2026-11-11,2,2685.82,Paid,Chennai
+1341,Meena Nair,meena.nair340@example.com,2026-02-23,6,391.69,Pending,Bengaluru
+1446,Imran Mehta,imran.mehta445@example.com,2026-08-17,1,2192.71,Paid,Delhi
+1389,Asha Reddy,asha.reddy388@example.com,2026-06-16,3,3456.83,PENDING ,Chennai
+1016,Sana Reddy,sana.reddy15@example.com,07-May-2026,3,1713.53,Paid,Pune
+1108,Meena Nair,meena.nair107@example.com,2026-05-04,5,4154.93,Refunded,
+1117,Arjun Iyer,arjun.iyer116@example.com,2026-12-10,5,1886.15,Paid,Mumbai
+1140,Ravi Reddy,ravi.reddy139@example.com,March 5th,3,1178.34,Paid,Delhi
+1365,Sana Reddy,sana.reddy364@example.com,2026-09-17,3,2837.26,Paid,Pune
+1068,John Iyer,john.iyer67@example.com,2026-13-01,7,2336.73,Paid,Chennai
+1430,Priya Nair,priya.nair429@example.com,2026-09-04,500,1172.16,Paid,Pune
+1181,Asha Iyer,john@@example.com,2026-09-11,5,580.40,Paid,Pune
+1470,Priya Singh,priya.singh469@example.com,2026-07-23,4,1956.80,Paid,Mumbai
+1383,John Singh,john.singh382@example.com,,5,1537.72,Paid,Delhi
+1300,Sana Khan,sana.khan299@example.com,2026-02-04,7,1249.04,Paid,Bengaluru
+1458,Kumar Rao,kumar.rao457@example.com,2026-06-28,3,1686.00,Paid,Pune
+1125,Asha Iyer,asha.iyer124@example.com,2026-07-07,1,1347.46,Paid,Mumbai
+1237,Ravi Mehta,ravi.mehta236@example.com,2026-01-15,4,585.92,Paid,Chennai
+1400,Ravi Reddy,ravi.reddy399@example.com,2026-06-06,2,1225.58,Paid,Chennai
+1368,John Khan,john.khan367@example.com,2026-06-14,2,718.77,Paid,Pune
+1303,Divya Nair,divya.nair302@example.com,2026-10-13,3,621.32,Paid,Chennai
+1176,John Iyer,john.iyer175@example.com,2026-03-16,2,919.03,Pending,Chennai
+1349,Sana Singh,sana.singh348@example.com,2026-08-19,7,403.43,Paid,Pune
+1357,Meena Mehta,,2026-08-16,4,1832.79,Paid,Mumbai
+1281,Meena Rao,meena.rao280@example.com,31/02/2026,4,1762.29,Paid,Delhi
+1191,Kumar Reddy,kumar.reddy190@example.com,2026-12-19,6,996.85,Pending,Chennai
+1104,Asha Khan,asha.khan103@example.com,,4,1658.06,Paid,Pune
+1202,Asha Rao,asha.rao201@example.com,2026-09-03,6,688.34,Paid,Bengaluru
+1403,John Reddy,john.reddy402@example.com,2026-10-18,3,977.22,Refunded,Delhi
+1187,Meena Reddy,meena.reddy186@example.com,2026-08-12,3,3589.12,Paid,Chennai
+1225,Meena Nair,meena.nair224@example.com,2026-12-31,6,2016.47,Paid,Bengaluru
+1391,  ASHA MEHTA ,asha.mehta390@example.com,2026-10-15,5,2293.45,Refunded,Chennai
+1245,Kumar Reddy,kumar.reddy244@example.com,2026-04-26,4,791.32,Pending,Bengaluru
+1311,Ravi Mehta,ravi.mehta310@example.com,2026-11-26,7,782.05,Paid,Delhi
+1084,Priya Nair,priya.nair83@example.com,2026-06-02,3,1909.39,Paid,Pune
+1165,Sana Mehta,sana.mehta164@example.com,2026-11-19,3,1425.67,Paid,Delhi
+1442,Arjun Mehta,arjun.mehta441@example.com,2026-01-04,3,1238.45,Paid,Pune
+1138,Imran Reddy,imran.reddy137@example.com,2026-01-21,1,1297.04,Refunded,Chennai
+1062,Sana Das,sana.das61@example.com,2026-04-05,5,2849.48,Paid,Delhi
+1215,Meena Mehta,meena.mehta214@example.com,2026-09-28,4,1009.74,Paid,Bengaluru
+1343,Ravi Khan,ravi.khan342@example.com,2026-01-08,3,483.48,Paid,Delhi
+1128,Meena Mehta,meena.mehta127@example.com,2026-03-15,1,9999999,Paid,Pune
+1370,Asha Iyer,asha.iyer369@example.com,17-Dec-2026,3,1688.68,Paid,Mumbai
+1060,Ravi Das,ravi.das59@example.com,2026-10-20,5,756.39,refunded,Mumbai
+1198,Ravi Nair,ravi.nair197@example.com,2026-06-30,1,TBD,Paid,Chennai
+1106,Arjun Das,arjun.das105@example.com,2027-01-05,5,1144.20,Pending,Delhi
+1011,  MEENA SINGH ,meena.singh10@example.com,2026-12-20,4,593.36,Paid,Mumbai
+1056,  JOHN NAIR ,john.nair55@example.com,2026-08-03,2,1191.95,Pending,Chennai
+1452,Kumar Nair,kumar.nair451@example.com,2026-03-13,1,2056.67,Paid,Mumbai
+1234,Priya Mehta,priya.mehta233@example.com,2026-04-15,4,,Paid,Bengaluru
+1057,Asha Singh,asha.singh56@example.com,2026-06-21,5,,Paid,Chennai
+1359,John Nair,john.nair358@example.com,2026-01-14,6,1518.85,Refunded,Pune
+1162,Divya Rao,divya.rao161@example.com,2026-08-22,2,1201.87,Paid,Bengaluru
+1089,Asha Mehta,asha.mehta88@example.com,2026-10-10,5,2953.96,Paid,Chennai
+1295,Arjun Das,arjun.das294@example.com,2026-08-19,3,,Pending,Pune
+1025,Ravi Das,ravi.das24@example.com,2026-02-21,2,1643.11,Paid,Pune
+1115,Arjun Das,arjun.das114@example.com,2026-08-05,3,336.54,Shipped,Delhi
+1397,  DIVYA MEHTA ,divya.mehta396@example.com,2026-12-08,1,582.82,Paid,Chennai
+1032,Sana Iyer,sana.iyer31@example.com,2026-11-21,3,1273.62,Paid,Bengaluru
+1340,Imran Singh,imran.singh339@example.com,,6,1019.64,Refunded,Chennai
+1255,Kumar Rao,kumar.rao254@example.com,2026-07-31,1,1259.77,Paid,Bengaluru
+1288,John Reddy,john.reddy287@example.com,2026-03-05,5,4987.69,Paid,Chennai
+1440,Meena Reddy,meena.reddy439@example.com,2026-11-17,2,1248.10,Paid,Pune
+1306,Arjun Iyer,arjun.iyer305@example.com,2026-06-07,4,9999999,Paid,Chennai
+1354,Priya Reddy,priya.reddy353@example.com,2026-07-19,5,1402.81,Paid,Mumbai
+1260,Ravi Singh,ravi.singh259@example.com,2026-04-18,4,,Pending,Delhi
+1444,John Nair,john.nair443@example.com,2026-12-12,4,1092.66,refunded,Pune
+1329,John Iyer,john.iyer328@example.com,2026-09-10,2,"1,500.00",Paid,Chennai
+1129,Ravi Das,ravi.das128@example.com,2026-09-09,6,2065.35,Pending,Pune
+1464,Divya Nair,divya.nair463@example.com,2026-05-14,1,655.99,Paid,Delhi
+1124,Imran Rao,imran.rao123@example.com,2026-12-31,5,414.84,Paid,Chennai
+1334,Kumar Mehta,kumar.mehta333@example.com,2026-12-05,3,"1,588.30",Paid,Mumbai
+1274,Divya Mehta,divya.mehta273@example.com,2026-12-09,2,723.47,Paid,Bengaluru
+1193,Divya Das,divya.das192@example.com,2026-09-15,2,614.41,Paid,Bengaluru
+1099,Priya Mehta,priya.mehta98@example.com,2026-01-19,5,1301.44,Refunded,Mumbai
+1402,Divya Das,divya.das401@example.com,2026-12-22,3,"1,655.99",Pending,Delhi
+1453,Sana Mehta,sana.mehta452@example.com,2026-11-12,5,6180.64,Paid,Mumbai
+1167,Divya Mehta,divya.mehta166@example.com,2026-06-06,7,1215.41,Paid,Chennai
+1219,Imran Mehta,imran.mehta218@example.com,2026-08-15,6,1005.52,Pending,Delhi
+1231,Meena Singh,meena.singh230@example.com,2026-02-21,4,373.31,Paid,Mumbai
+1147,Arjun Das,arjun.das146@example.com,2026-07-10,6,1655.33,Pending,Chennai
+1435,Priya Reddy,priya.reddy434@example.com,2026-10-23,3,1147.45,Pending,Delhi
+1352,Meena Das,meena.das351@example.com,2026-06-10,4,2442.63,Paid,Chennai
+1398,Kumar Reddy,kumar.reddy397@example.com,2026-13-01,5,1483.30,Pending,Mumbai
+1230,Arjun Khan,arjun.khan229@example.com,2027-01-05,4,1073.05,Paid,Mumbai
+1428,Ravi Rao,ravi.rao427@example.com,2026-10-22,2,2542.89,Paid,Delhi
+1307,Meena Khan,meena.khan306@example.com,2026-11-12,2,1534.19,Paid,Chennai
+1450,John Mehta,,2026-05-07,6,1093.02,Pending,Chennai
+1109,John Reddy,john.reddy108@example.com,2026-06-27,2,1215.12,Paid,Pune
+1252,Meena Singh,meena.singh251@example.com,2026-08-22,4,-250.00,Pending,Delhi
+1004,Imran Reddy,imran.reddy3@example.com,2026-10-25,1,1189.48,Paid,Delhi
+1393,Meena Iyer,meena.iyer392@example.com,2026-04-07,1,1054.11,Refunded,Bengaluru
+1186,Kumar Das,kumar.das185@example.com,2026-11-01,6,TBD,Paid,Delhi
+1083,Arjun Iyer,arjun.iyer82@example.com,2026-02-05,3,608.98,Pending,Mumbai
+1413,Arjun Khan,arjun.khan412@example.com,2026-06-29,1,1084.70,Refunded,Bengaluru
+1054,Arjun Reddy,two words@x.com,2026-05-12,4,1250.95,Paid,Bengaluru
+1371,Sana Das,sana.das370@example.com,2026-02-05,4,1731.45,PENDING ,Chennai
+1085,Asha Reddy,asha.reddy84@example.com,2026-11-05,3,670.59,Paid,Delhi
+1432,Meena Das,meena.das431@example.com,14-Mar-2026,2,1738.46,Paid,Pune
+1429,Kumar Reddy,kumar.reddy428@example.com,2026-04-15,5,878.39,Pending,Delhi
+1271,Asha Khan,asha.khan270@example.com,2026-04-09,5,9999999,Pending,Pune
+1426,  ASHA MEHTA ,asha.mehta425@example.com,2026-11-14,1,1115.14,Paid,Delhi
+1346,Kumar Khan,kumar.khan345@example.com,2026-07-23,5,656.34,Paid,Delhi
+1075,  KUMAR DAS ,kumar.das74@example.com,2026-01-06,5,2191.61,Paid,Pune
+1459,Meena Singh,meena.singh458@example.com,2026-01-24,6,1071.31,Shipped,Pune
+1408,Kumar Mehta,name@nodot,2026-06-17,1,1103.00,Paid,Bengaluru
+1279,Priya Iyer,priya.iyer278@example.com,2026-12-26,4,1033.43,Paid,Bengaluru
+1318,Arjun Reddy,arjun.reddy317@example.com,2026-07-16,1,787.34,Paid,Pune
+1024,Kumar Iyer,kumar.iyer23@example.com,2026-11-04,2,1345.68,Paid,Delhi
+1283,Divya Rao,divya.rao282@example.com,2026-08-19,4,2865.03,Paid,Mumbai
+1155,Sana Iyer,sana.iyer154@example.com,2026-09-28,5,966.45,Refunded,
+1226,John Mehta,john.mehta225@example.com,2026-10-16,2,887.27,Paid,Chennai
+1282,Arjun Reddy,arjun.reddy281@example.com,2026-03-06,4,459.40,Paid,
+1460,Ravi Mehta,@x.com,2026-07-15,3,757.05,Pending,Delhi
+1344,Imran Iyer,imran.iyer343@example.com,2026-08-17,2,1164.62,Paid,Delhi
+1051,Asha Das,asha.das50@example.com,2026-11-29,7,1009.58,Paid,
+1039,Arjun Khan,arjun.khan38@example.com,2026-08-30,1,606.57,Pending,Pune
+1194,Arjun Mehta,arjun.mehta193@example.com,2026-04-14,1,647.97,Paid,Pune
+1285,Imran Nair,imran.nair284@example.com,2026-02-22,2,1066.36,Paid,Mumbai
+1189,Asha Khan,asha.khan188@example.com,2026-02-23,6,1336.95,Paid,Bengaluru
+1025,Ravi Das,ravi.das24@example.com,2026-02-21,2,1643.11,Paid,Pune
+1006,John Khan,john.khan5@example.com,2026-05-06,2,TBD,Pending,Delhi
+1076,Meena Nair,meena.nair75@example.com,2026-03-15,4,498.32,Paid,Bengaluru
+1143,Divya Khan,divya.khan142@example.com,2026-10-16,1,620.21,Paid,Mumbai
+1048,Asha Mehta,asha.mehta47@example.com,2026-12-20,4,1110.63,Pending,Delhi
+1047,Imran Iyer,imran.iyer46@example.com,2026-08-03,7,762.65,PENDING ,Delhi
+1071,Imran Nair,imran.nair70@example.com,2026-08-17,7,620.85,Paid,Mumbai
+1235,Asha Rao,asha.rao234@example.com,2026-11-09,7,2138.64,Pending,Chennai
+1080,Meena Rao,meena.rao79@example.com,2026-05-06,1,353.66,Paid,Delhi
+1031,Asha Das,asha.das30@example.com,2026-12-08,4,1119.18,Paid,Bengaluru
+1012,Priya Nair,priya.nair11@example.com,2026-02-23,2,994.20,Refunded,Delhi
+1469,Kumar Mehta,kumar.mehta468@example.com,2026-03-31,1,492.46,Pending,Bengaluru
+1476,Divya Iyer,divya.iyer475@example.com,2026-02-14,2,382.29,Paid,Bengaluru
+1447,Arjun Mehta,arjun.mehta446@example.com,2026-04-14,3,,Pending,Bengaluru
+1355,Meena Mehta,meena.mehta354@example.com,2026-08-05,2,1140.58,Paid,Pune
+1116,Imran Iyer,,2026-11-30,2,896.11,Paid,Pune
+1026,John Nair,john.nair25@example.com,2026-07-22,2,1083.88,Refunded,Delhi
+1196,Ravi Nair,ravi.nair195@example.com,31/02/2026,2,1093.28,Pending,Bengaluru
+1272,Imran Iyer,imran.iyer271@example.com,13-Jun-2026,7,772.74,Pending,Mumbai
+1066,Divya Reddy,divya.reddy65@example.com,2026-01-28,7,1458.57,Pending,Chennai
+1261,Asha Rao,asha.rao260@example.com,2026-12-16,1,427.42,Paid,Pune
+1046,Meena Nair,meena.nair45@example.com,2026-06-20,4,712.30,Paid,Mumbai
+1249,Divya Mehta,divya.mehta248@example.com,2026-06-17,5,1118.71,Paid,Pune
+1225,Meena Nair,meena.nair224@example.com,2026-12-31,6,2016.47,Paid,Bengaluru
+1479,Priya Iyer,priya.iyer478@example.com,2026-08-04,1,2235.99,Paid,Chennai
+1449,Meena Khan,meena.khan448@example.com,2026-04-11,2,twelve,Paid,Mumbai
+1467,Meena Iyer,meena.iyer466@example.com,2026-11-17,3,623.37,Pending,Pune
+1463,Priya Singh,priya.singh462@example.com,2026-09-15,3,1372.55,Paid,Pune
+1069,Kumar Das,kumar.das68@example.com,2026-10-15,2,"1,500.00",Paid,Bengaluru
+1022,Meena Mehta,meena.mehta21@example.com,2026-10-13,1,858.59,Paid,Bengaluru
+1078,Asha Singh,asha.singh77@example.com,2026-01-15,5,852.44,Pending,Delhi
+1382,Divya Singh,divya.singh381@example.com,2026-07-11,6,2506.51,Paid,Pune
+1443,Arjun Khan,arjun.khan442@example.com,2026-07-14,5,2868.55,Paid,Bengaluru
+1395,Divya Reddy,divya.reddy394@example.com,2026-09-27,1,1439.61,Paid,Delhi
+1280,Arjun Singh,arjun.singh279@example.com,2026-09-08,2,2414.40,Paid,Bengaluru
+1059,Sana Singh,sana.singh58@example.com,2026-01-27,4,811.19,Paid,Delhi
+1126,Asha Rao,asha.rao125@example.com,2026-06-16,3,1644.30,Paid,Delhi
+1229,Meena Mehta,meena.mehta228@example.com,2026-02-07,1,,Paid,Mumbai
+,Divya Khan,divya.khan42@example.com,2026-03-25,3,1095.34,Refunded,Bengaluru
+1005,  KUMAR SINGH ,kumar.singh4@example.com,2026-03-30,3,697.01,Paid,Pune
+1122,Asha Rao,,2026-10-25,1,1196.17,Paid,Pune
+1169,Imran Rao,imran.rao168@example.com,2026-02-19,5,3972.04,Pending,Pune
+1141,John Singh,john.singh140@example.com,2026-09-24,4,1506.81,Paid,Pune
+1320,Kumar Das,kumar.das319@example.com,2026-04-15,4,1057.02,Paid,
+1065,Meena Reddy,meena.reddy64@example.com,2026-10-15,5,twelve,Pending,Pune
+1327,Imran Iyer,imran.iyer326@example.com,2026-08-01,1,1378.09,Pending,Mumbai
+1110,Kumar Das,kumar.das109@example.com,2026-11-08,4,626.18,Paid,Chennai
+1456,Meena Reddy,meena.reddy455@example.com,2026-11-21,4,1800.88,Refunded,Pune
+1119,Divya Reddy,divya.reddy118@example.com,2026-01-20,5,1421.51,Paid,Pune
+1206,Sana Khan,sana.khan205@example.com,2026-04-07,7,2105.32,Paid,Chennai
+1412,Divya Singh,divya.singh411@example.com,2026-11-28,2,1033.32,Paid,Chennai
+1465,Arjun Nair,arjun.nair464@example.com,2026-04-15,2,356.24,Paid,Chennai
+1304,John Nair,john.nair303@example.com,2026-10-25,7,,Paid,Mumbai
+1007,John Mehta,john.mehta6@example.com,2026-03-15,2,1724.07,Paid,Bengaluru
+1466,Sana Reddy,sana.reddy465@example.com,2026-08-16,3,3040.19,Paid,Mumbai
+1270,Imran Nair,imran.nair269@example.com,2026-10-21,7,2345.12,Pending,Mumbai
+1019,John Reddy,john.reddy18@example.com,2026-04-08,1,1457.99,Pending,Delhi
+1417,John Nair,john.nair416@example.com,2026-12-22,2,945.52,Paid,Mumbai
+1238,Sana Iyer,sana.iyer237@example.com,2026-08-14,3,1314.60,Paid,Delhi
+1262,Imran Das,imran.das261@example.com,tomorrow,2,1577.49,Paid,Chennai
+1473,Divya Singh,divya.singh472@example.com,2026-12-28,4,"5,028.46",Paid,Delhi
+1302,Meena Nair,meena.nair301@example.com,2026-04-03,2,1215.41,Pending,Chennai
+1123,  ARJUN NAIR ,arjun.nair122@example.com,2026-02-20,5,1689.27,Paid,Delhi
+1079,Divya Nair,divya.nair78@example.com,28-Aug-2026,2,1783.14,Pending,Bengaluru
+1394,Ravi Nair,ravi.nair393@example.com,14-Aug-2026,7,752.41,Paid,Pune
+1152,Kumar Rao,kumar.rao151@example.com,2026-03-15,6,582.37,Pending,Mumbai
+1287,Sana Iyer,sana.iyer286@example.com,2026-11-09,1,793.82,PENDING ,Pune
+1164,Priya Khan,priya.khan163@example.com,2026-11-09,7,1710.34,Pending,Delhi
+1455,  ARJUN MEHTA ,arjun.mehta454@example.com,2026-04-03,6,600.32,Paid,Delhi
+1266,Ravi Singh,ravi.singh265@example.com,2026-07-26,2,601.49,Paid,Delhi
+1372,Asha Rao,asha.rao371@example.com,,5,1168.25,Pending,Pune
+1474,Ravi Reddy,ravi.reddy473@example.com,2026-10-28,5,2078.09,Paid,Delhi
+1144,Priya Khan,priya.khan143@example.com,13-13-2026,6,803.77,Pending,Chennai
+1396,Kumar Khan,kumar.khan395@example.com,2026-03-21,4,,Paid,Mumbai
+1299,Meena Rao,meena.rao298@example.com,2026-08-06,6,2109.63,Paid,Pune
+1200,Arjun Singh,arjun.singh199@example.com,2026-03-18,5,1031.12,Paid,Pune
+1042,Sana Iyer,sana.iyer41@example.com,2026-05-01,4,1610.33,Paid,Delhi
+1289,John Rao,john.rao288@example.com,2026-10-23,4,1205.85,Paid,Pune
+1333,Meena Rao,meena.rao332@example.com,06-May-2026,7,1096.42,Paid,Delhi
+1232,Asha Khan,asha.khan231@example.com,2026-04-29,5,578.56,Pending,Delhi
+1246,Kumar Reddy,kumar.reddy245@example.com,2026-01-07,2,1088.51,Pending,Pune
+1377,Ravi Iyer,ravi.iyer376@example.com,2026-08-08,2,312.24,PENDING ,Bengaluru
+1419,Asha Iyer,asha.iyer418@example.com,2026-06-21,7,1795.68,Refunded,Chennai
+1315,Arjun Nair,arjun.nair314@example.com,2026-02-16,0,1983.16,Paid,Bengaluru
+1264,Ravi Reddy,ravi.reddy263@example.com,2026-06-30,3,TBD,Paid,Mumbai
+1030,Ravi Mehta,ravi.mehta29@example.com,2026-01-07,4,409.88,Paid,Pune
+1239,Ravi Mehta,ravi.mehta238@example.com,2026-12-28,4,twelve,Paid,Delhi
+1251,Ravi Nair,ravi.nair250@example.com,2026-03-19,1,"1,500.00",Paid,Pune
+1163,Priya Nair,priya.nair162@example.com,2026-06-11,4,460.97,Paid,Delhi
+1150,  MEENA KHAN ,meena.khan149@example.com,2026-04-06,7,861.66,Paid,Delhi
+1378,Sana Rao,sana.rao377@example.com,2026-07-13,2,1356.52,Cancelled,Mumbai
+1374,Arjun Khan,arjun.khan373@example.com,2026-03-25,7,651.74,Pending,Chennai
+1095,  KUMAR NAIR ,kumar.nair94@example.com,2026-11-03,3,1661.63,Paid,Bengaluru
+1318,Arjun Reddy,arjun.reddy317@example.com,2026-07-16,1,887.34,Paid,Pune
+1222,Sana Iyer,sana.iyer221@example.com,2027-01-05,4,978.40,Pending,Delhi
+1086,Priya Khan,priya.khan85@example.com,2026-11-25,6,1876.48,Paid,Delhi
+1188,  IMRAN MEHTA ,imran.mehta187@example.com,2026-09-03,6,1460.31,Refunded,Delhi
+1090,Sana Singh,sana.singh89@example.com,2026-08-16,1,1061.40,refunded,Pune
+1321,John Rao,john.rao320@example.com,2026-06-14,4,1760.28,refunded,Mumbai
+1035,John Iyer,john.iyer34@example.com,2026-06-07,5,1220.94,Paid,Chennai
+1218,  MEENA SINGH ,meena.singh217@example.com,2026-01-08,1,2892.99,Pending,Delhi
+1073,Imran Khan,imran.khan72@example.com,2026-03-12,3,1847.09,Paid,Delhi
+1221,  MEENA NAIR ,meena.nair220@example.com,2026-07-08,6,1422.07,Paid,Bengaluru
+1305,Ravi Mehta,ravi.mehta304@example.com,2026-07-12,3,1835.45,Paid,Bengaluru
+1375,Arjun Nair,arjun.nair374@example.com,2026-10-23,6,1458.50,Paid,Chennai
+1465,Arjun Nair,arjun.nair464@example.com,2026-04-15,2,356.24,Paid,Chennai
+1013,Priya Khan,priya.khan12@example.com,2026-12-25,3,1449.36,Paid,Mumbai
+1199,  MEENA SINGH ,meena.singh198@example.com,2026-12-13,6,2475.54,Paid,Pune
+1214,Priya Nair,priya.nair213@example.com,2026-09-22,4,630.57,Paid,Pune
+1438,Asha Singh,asha.singh437@example.com,2026-12-14,7,938.36,refunded,Pune
+1235,Asha Rao,asha.rao234@example.com,2026-11-09,7,2038.64,Pending,Chennai
+1418,Arjun Reddy,arjun.reddy417@example.com,2026-08-19,4,917.61,Pending,Bengaluru
+1348,John Mehta,john.mehta347@example.com,2026-11-09,4,1247.34,Refunded,
+1390,Priya Mehta,priya.mehta389@example.com,2026-05-16,5,972.38,Paid,Bengaluru
+1097,Arjun Iyer,arjun.iyer96@example.com,2026-12-08,3,603.17,Paid,Chennai
+1326,Priya Mehta,priya.mehta325@example.com,2026-09-24,4,794.75,Refunded,Mumbai
+1298,Priya Khan,name@nodot,2026-07-29,5,1520.92,Paid,Delhi
+1064,Divya Iyer,divya.iyer63@example.com,2026-09-03,5,1176.11,Paid,Pune
+1223,Kumar Nair,,2026-07-10,6,958.65,Paid,Pune
+1096,Imran Khan,,2026-10-10,5,1675.61,Paid,Chennai
+1014,  SANA SINGH ,sana.singh13@example.com,2026-09-20,7,1319.54,Paid,Chennai
+1018,Asha Khan,asha.khan17@example.com,2026-06-16,5,909.90,Paid,Chennai
+1362,Meena Iyer,meena.iyer361@example.com,2026-12-27,4,1554.33,PENDING ,Chennai
+1247,Asha Mehta,asha.mehta246@example.com,2026-03-27,4,2333.38,Paid,Chennai
+1388,Arjun Mehta,arjun.mehta387@example.com,2026-11-16,3,1035.30,Paid,Bengaluru
+1208,Arjun Das,arjun.das207@example.com,2026-03-01,6,2764.56,Cancelled,Mumbai
+1091,Imran Das,imran.das90@example.com,2026-08-14,7,1161.24, paid,Mumbai
+1308,Sana Rao,sana.rao307@example.com,2026-10-23,5,1087.23,Paid,
+1330,Arjun Mehta,arjun.mehta329@example.com,2026-07-18,3,1503.94,Refunded,
+1360,Priya Mehta,priya.mehta359@example.com,2026-05-25,1,742.30,refunded,Chennai
+1040,Arjun Singh,arjun.singh39@example.com,2026-12-11,7,404.21,Pending,Pune
+1087,Sana Nair,sana.nair86@example.com,2026-05-18,1,2171.42,Pending,Chennai
+1182,Meena Nair,no-at-sign.com,2026-10-30,3,1243.10,Paid,Delhi
+1431,Asha Iyer,asha.iyer430@example.com,2026-02-06,4,418.84,Paid,Delhi
+1146,Sana Das,sana.das145@example.com,2026-03-18,1,6327.37,Paid,Delhi
+1159,  RAVI IYER ,ravi.iyer158@example.com,2026-07-07,6,1042.58,Paid,Delhi
+1405,Kumar Nair,kumar.nair404@example.com,2026-12-26,7,957.88,Paid,Delhi
+1366,John Iyer,john.iyer365@example.com,2026-04-26,2,TBD,Paid,Delhi
+1367,Divya Rao,divya.rao366@example.com,2026-11-18,4,651.96,Paid,Bengaluru
+1350,Kumar Iyer,kumar.iyer349@example.com,2026-01-25,2,2033.37,Paid,Pune
+1201,Meena Mehta,meena.mehta200@example.com,2026-01-05,7,1069.28,Paid,
+1293,Ravi Iyer,ravi.iyer292@example.com,2026-09-22,2,764.79,Paid,
+1072,Imran Reddy,imran.reddy71@example.com,2026-03-04,2,"1,642.58",Paid,Chennai
+1427,Arjun Mehta,arjun.mehta426@example.com,2026-02-04,7,1297.59,Paid,Mumbai
+1415,Sana Khan,sana.khan414@example.com,2026-02-01,5,410.68,Paid,Bengaluru
+1021,Ravi Khan,ravi.khan20@example.com,2026-03-20,5,644.64,Refunded,Chennai
+1392,Priya Rao,priya.rao391@example.com,2026-09-03,2,1666.38,Cancelled,Bengaluru
+1477,  ASHA MEHTA ,asha.mehta476@example.com,2026-03-12,7,1995.68,Paid,Delhi
+1462,  KUMAR SINGH ,kumar.singh461@example.com,2026-01-23,4,1701.52,Paid,Pune
+1387,Ravi Nair,ravi.nair386@example.com,2026-06-08,1,1408.42,refunded,Bengaluru
+1134,Divya Das,divya.das133@example.com,2026-01-27,7,551.29,Pending,Bengaluru
+1061,Meena Khan,meena.khan60@example.com,2026-01-30,3,1187.23,Paid,Mumbai
+1061,Meena Khan,meena.khan60@example.com,2026-01-30,3,1187.23,Paid,Mumbai
+1478,Arjun Khan,arjun.khan477@example.com,2026-04-21,500,2008.27,Paid,Mumbai
+1101,Asha Rao,,2026-12-03,3,1722.84,Paid,Pune
+1020,Kumar Iyer,kumar.iyer19@example.com,2026-12-23,1,1386.91,Pending,Chennai
+1472,  RAVI RAO ,ravi.rao471@example.com,2026-10-19,7,1161.06,Paid,Delhi
+1461,John Rao,john.rao460@example.com,2026-08-28,4,1634.86,Paid,Mumbai
+1265,John Singh,john.singh264@example.com,2026-09-09,2,623.90,Paid,Bengaluru
+1277,Imran Rao,imran.rao276@example.com,2026-10-21,2,789.74,Paid,Mumbai
+1009,Kumar Mehta,kumar.mehta8@example.com,2026-06-11,5,895.44,Paid,Pune
+1310,  MEENA IYER ,meena.iyer309@example.com,2026-07-09,1,2023.19,Pending,Pune
+1284,Arjun Rao,arjun.rao283@example.com,2026-03-14,500,867.38,Refunded,Chennai
+1471,Imran Rao,imran.rao470@example.com,2026-10-12,7,840.33,Pending,Mumbai
+1093,Asha Das,asha.das92@example.com,2026-07-27,7,1964.28,Paid,Delhi
+1253,John Singh,john.singh252@example.com,2026-11-22,4,1344.44,Paid,Mumbai
+1033,Priya Khan,priya.khan32@example.com,2026-13-01,5,1610.88,Paid,Pune
+1136,Arjun Das,arjun.das135@example.com,2027-01-05,4,3073.49,Paid,Chennai
+1023,Divya Rao,divya.rao22@example.com,2026-02-06,2,1676.45,Paid,Chennai
+1063,John Singh,john.singh62@example.com,2026-02-10,6,1082.17,Refunded,Chennai
+1299,Meena Rao,meena.rao298@example.com,2026-08-06,6,2109.63,Paid,Pune
+1216,  ASHA KHAN ,asha.khan215@example.com,2026-09-29,5,344.80,Paid,Bengaluru
+1410,Imran Rao,imran.rao409@example.com,2026-11-02,3,,Paid,Mumbai
+1420,Meena Singh,meena.singh419@example.com,2026-07-14,1,1075.62,Refunded,Pune
+1258,Priya Das,priya.das257@example.com,2026-12-29,5,1757.13,Paid,Mumbai
+,Priya Rao,priya.rao52@example.com,2026-10-17,3,675.70,Paid,Pune
+1411,John Iyer,john.iyer410@example.com,2026-10-27,5,"1,500.00",Paid,Delhi
+1174,John Das,john.das173@example.com,2026-08-30,6,1542.18,Refunded,Mumbai
+1036,John Singh,john.singh35@example.com,,5,550.91,Pending,Pune
+1179,Sana Nair,sana.nair178@example.com,2026-05-10,6,1860.11,Paid,Delhi
+1168,  SANA DAS ,sana.das167@example.com,2026-06-19,4,736.74,Paid,Bengaluru
+1227,Asha Reddy,asha.reddy226@example.com,2026-06-24,5,1656.54,Paid,Delhi
+1121,Divya Mehta,divya.mehta120@example.com,2026-09-22,4,703.95,Paid,Delhi
+1276,Priya Singh,priya.singh275@example.com,2026-12-16,4,1309.06,Pending,Delhi
+1045,  JOHN SINGH ,john.singh44@example.com,2026-02-05,4,870.89,Paid,Pune
+1301,Arjun Das,arjun.das300@example.com,2026-02-17,6,1077.12,Pending,Pune
+1325,Priya Khan,priya.khan324@example.com,2026-08-20,6,408.10,Paid,Chennai
+1077,Priya Nair,priya.nair76@example.com,2026-09-01,3,,Paid,Chennai
+1209,Kumar Reddy,kumar.reddy208@example.com,2026-12-08,2,1113.79,PENDING ,Delhi
+1369,Sana Singh,sana.singh368@example.com,2026-03-19,5,767.72,Paid,Delhi
+1213,Priya Mehta,priya.mehta212@example.com,2026-03-02,1,753.77,Paid,Chennai
+1268,Meena Rao,meena.rao267@example.com,2026-01-10,2,1026.46,Pending,Delhi
+1312,Divya Reddy,no-at-sign.com,2026-07-01,2,633.73,Paid,Pune
+1217,Divya Das,divya.das216@example.com,2026-11-12,6,1930.39,Paid,Pune
+1434,John Khan,john.khan433@example.com,2026-05-01,7,646.22,Pending,Delhi
+1010,Arjun Iyer,arjun.iyer9@example.com,2026-07-28,1,1680.19,Refunded,Pune
+1404,Meena Iyer,meena.iyer403@example.com,2026-08-04,6,1916.46,Paid,
+1422,Divya Khan,divya.khan421@example.com,2026-11-08,1,-250.00,Paid,Bengaluru
+1286,Meena Das,meena.das285@example.com,2026-05-18,5,9999999,Paid,Bengaluru
+1296,Kumar Rao,kumar.rao295@example.com,2026-03-01,2,747.61,Pending,Bengaluru
+1105,John Das,john.das104@example.com,2026-07-17,6,1438.10,Paid,Mumbai
+1313,John Mehta,john.mehta312@example.com,2026-05-15,0,1079.21,Paid,Pune
+1433,Divya Mehta,divya.mehta432@example.com,2026-05-23,7,9999999,Paid,Delhi
+1078,Asha Singh,asha.singh77@example.com,2026-01-15,5,952.44,Pending,Delhi
+1092,Asha Nair,asha.nair91@example.com,2027-01-05,3,1779.08,Paid,Chennai
+1183,Kumar Iyer,,2026-08-12,7,1964.91,Paid,Delhi
+1316,Divya Iyer,divya.iyer315@example.com,2026-05-17,6,575.46,Paid,Delhi
+1454,Sana Mehta,sana.mehta453@example.com,2026-07-08,4,4564.30,Paid,Chennai
+1173,Divya Singh,divya.singh172@example.com,2026-05-21,1,1562.53,Paid,Bengaluru
+1233,Imran Nair,imran.nair232@example.com,29-Jul-2026,7,1308.13,Paid,Bengaluru
+1468,Ravi Rao,ravi.rao467@example.com,2026-06-19,2,1004.58,Paid,Delhi
+1037,Arjun Rao,arjun.rao36@example.com,2026-03-23,0,1477.92,Pending,Pune
+1157,Ravi Singh,ravi.singh156@example.com,2026-03-09,1,"1,500.00",Paid,Mumbai
+1003,Imran Khan,imran.khan2@example.com,2026-09-15,7,910.85,refunded,Mumbai
+1243,Priya Reddy,priya.reddy242@example.com,2026-05-10,7,1023.35,Paid,Mumbai
+1309,  PRIYA KHAN ,priya.khan308@example.com,2026-06-19,6,838.15,Paid,Mumbai
+,Ravi Das,ravi.das289@example.com,2026-12-12,7,141.27,Paid,Mumbai
+1049,Ravi Singh,ravi.singh48@example.com,13-13-2026,5,1271.11,Pending,Bengaluru
+1142,Imran Singh,imran.singh141@example.com,2026-12-31,5,2208.92,Cancelled,Delhi
+1224,Arjun Mehta,arjun.mehta223@example.com,2026-09-03,5,1653.11,Paid,Chennai
+1353,Imran Khan,imran.khan352@example.com,2026-03-24,7,234.98,Paid,Chennai
+1184,Imran Rao,imran.rao183@example.com,2026-08-02,6,1135.11,Pending,
+1332,Sana Khan,sana.khan331@example.com,2026-02-24,3,547.08,Paid,
+1102,Meena Singh,meena.singh101@example.com,2026-10-10,7,950.71,Paid,Pune
+1480,Divya Rao,divya.rao479@example.com,2026-02-18,1,,Pending,Pune
+1161,Arjun Khan,arjun.khan160@example.com,2026-02-09,4,2139.59,Paid,Mumbai
+1337,Asha Singh,asha.singh336@example.com,2026-09-14,6,1330.72,Pending,Bengaluru
+1401,Arjun Das,arjun.das400@example.com,2025-12-30,7,420.01,Paid,Mumbai
+1220,John Rao,john.rao219@example.com,2026-03-18,6,1145.02,Paid,Delhi
+1100,Imran Mehta,imran.mehta99@example.com,2026-12-23,6,1166.75,Pending,Mumbai
+1381,Kumar Nair,kumar.nair380@example.com,2026-05-15,3,851.20,Paid,Bengaluru
+1236,  SANA REDDY ,sana.reddy235@example.com,2026-08-15,2,2577.57,Paid,Bengaluru
+1445,Sana Singh,sana.singh444@example.com,2026-02-26,4,,Refunded,Mumbai
+1118,Arjun Rao,arjun.rao117@example.com,2026-05-10,5,2177.11,Refunded,Mumbai
+1342,Asha Das,asha.das341@example.com,2026-04-29,4,3491.21,Paid,Chennai
+1002,Meena Das,meena.das1@example.com,2026-09-10,5,1631.69,Paid,Chennai
+1114,Sana Khan,sana.khan113@example.com,2026-11-15,4,1668.61,Pending,Bengaluru
+1416,Ravi Singh,ravi.singh415@example.com,2026-08-09,2,754.42,Paid,Mumbai
+1175,Arjun Iyer,arjun.iyer174@example.com,2026-05-01,1,1116.27,Paid,Chennai
+1254,John Das,john.das253@example.com,2026-07-09,1,1531.88,Paid,Bengaluru
+1439,  JOHN RAO ,john.rao438@example.com,2026-11-29,6,1217.24,Paid,Mumbai
+,Asha Mehta,asha.mehta184@example.com,2026-12-02,1,468.00,Pending,Chennai
+1166,Sana Das,sana.das165@example.com,2026-01-09,3,859.46,Paid,Pune
+1373,Priya Nair,priya.nair372@example.com,2026-05-22,2,2498.43,Shipped,Mumbai
+1275,Priya Reddy,priya.reddy274@example.com,2026-03-20,6,305.64,Paid,Pune
+1193,Divya Das,divya.das192@example.com,2026-09-15,2,514.41,Paid,Bengaluru
+1001,Priya Mehta,priya.mehta0@example.com,2026-12-06,1,1647.19,Paid,Bengaluru
+1055,Ravi Khan,ravi.khan54@example.com,2026-12-13,4,998.19,Paid,Chennai
+1376,Asha Singh,asha.singh375@example.com,2026-07-15,3,N/A,Paid,Chennai
+1029,Imran Mehta,imran.mehta28@example.com,2026-11-21,4,347.73,Paid,Delhi
+1207,Imran Rao,imran.rao206@example.com,2026-09-02,6,521.44,Paid,Delhi
+1384,John Rao,john.rao383@example.com,2026-10-15,2,467.16,Paid,
+1160,Sana Das,sana.das159@example.com,2026-04-14,6,1124.50,Paid,Chennai
+1050,Imran Mehta,imran.mehta49@example.com,2026-10-06,2,1835.48,Cancelled,Delhi
+1351,Sana Das,sana.das350@example.com,2026-02-10,2,-250.00,Pending,Bengaluru
+1021,Ravi Khan,ravi.khan20@example.com,2026-03-20,5,544.64,Refunded,Chennai
+1294,Kumar Khan,kumar.khan293@example.com,13-13-2026,3,1607.14,Paid,Chennai
+1177,Kumar Das,kumar.das176@example.com,2026-10-03,6,3466.06,Shipped,Mumbai
+1336,Priya Rao,priya.rao335@example.com,2026-05-02,6,1744.90,Refunded,Chennai
+1380,Arjun Rao,arjun.rao379@example.com,2026-06-24,2,2776.59,Paid,Bengaluru
+1034,John Nair,john.nair33@example.com,2026-05-23,5,1616.79,Pending,Bengaluru
+1172,  JOHN IYER ,john.iyer171@example.com,2026-06-23,1,660.63,Paid,Bengaluru
+1008,Divya Reddy,divya.reddy7@example.com,2026-01-17,1,451.58,PENDING ,Pune
+1319,Kumar Rao,kumar.rao318@example.com,2026-04-26,6,596.51,Paid,Chennai
+1024,Kumar Iyer,kumar.iyer23@example.com,2026-11-04,2,1445.68,Paid,Delhi
+1107,  RAVI KHAN ,ravi.khan106@example.com,2026-08-09,2,861.18,Paid,Mumbai
+1414,John Khan,john.khan413@example.com,2026-02-26,6,380.29,Refunded,Bengaluru
+1098,Sana Nair,sana.nair97@example.com,2026-06-04,7,1349.48,PENDING ,Bengaluru
+1111,John Rao,john.rao110@example.com,2026-02-16,4,1371.28,Paid,Bengaluru
+1361,Meena Khan,meena.khan360@example.com,2026-12-19,6,603.33,Paid,Pune
+1070,Imran Das,imran.das69@example.com,11-May-2026,4,2490.21,Paid,Pune
+1347,Sana Reddy,sana.reddy346@example.com,2026-11-26,5,420.23,Paid,Chennai
+1436,John Mehta,john@@example.com,2026-05-10,6,819.28,Paid,Pune
+1130,Imran Nair,imran.nair129@example.com,2026-04-05,5,1875.47,Paid,Chennai
+1317,Sana Rao,sana.rao316@example.com,2026-05-16,6,591.45,Pending,Chennai
+1448,  IMRAN KHAN ,imran.khan447@example.com,2026-12-06,6,1940.52,Pending,Chennai
+1259,Kumar Mehta,kumar.mehta258@example.com,2026-12-14,5,1519.72,Refunded,
+1323,Divya Khan,divya.khan322@example.com,2026-12-13,4,381.52,Pending,Bengaluru
+1151,Asha Rao,asha.rao150@example.com,2026-07-09,7,330.86,Paid,Mumbai
+1475,Priya Nair,priya.nair474@example.com,2026-10-31,4,N/A,Paid,Pune
+1338,Arjun Nair,arjun.nair337@example.com,2026-12-17,3,1659.30,Paid,Chennai
+1027,Priya Das,priya.das26@example.com,2026-07-10,5,TBD,Refunded,Mumbai
+1399,John Rao,john.rao398@example.com,2026-04-25,3,1627.61,Paid,Pune
+1424,Sana Khan,sana.khan423@example.com,2026-06-04,4,N/A,Pending,Mumbai
+1094,Asha Singh,asha.singh93@example.com,2027-01-05,7,1170.79,Paid,Mumbai
+1429,Kumar Reddy,kumar.reddy428@example.com,2026-04-15,5,878.39,Pending,Delhi
+1149,Imran Reddy,imran.reddy148@example.com,2026-11-19,6,2637.20,Paid,Chennai
+1088,John Rao,john.rao87@example.com,2026-02-02,7,566.10,Refunded,Chennai
+1423,Ravi Das,ravi.das422@example.com,2026-04-10,4,1292.06,Pending,Chennai
+1120,Priya Rao,priya.rao119@example.com,2026-09-22,4,1807.52,Paid,Bengaluru
+1406,Asha Iyer,asha.iyer405@example.com,2026-10-25,2,791.86,Pending,Delhi
+1139,  PRIYA MEHTA ,priya.mehta138@example.com,2026-11-28,3,2117.88,Pending,Pune
+1170,Ravi Nair,ravi.nair169@example.com,2026-08-14,3,2058.33,Paid,Chennai
+1364,Kumar Singh,kumar.singh363@example.com,2026-03-12,3,781.27,Pending,Chennai
+1203,Meena Reddy,meena.reddy202@example.com,2026-09-02,3,679.03,Pending,Chennai
+1148,  KUMAR KHAN ,kumar.khan147@example.com,2026-05-30,7,1809.46,Paid,Chennai
+1278,Meena Khan,meena.khan277@example.com,2026-11-26,1,2229.63,Refunded,Mumbai
+1257,Kumar Khan,kumar.khan256@example.com,2026-05-20,4,-250.00,Paid,Pune
+1457,Sana Das,sana.das456@example.com,2026-06-15,2,2642.72,Pending,Bengaluru
+1441,Divya Mehta,divya.mehta440@example.com,2026-07-08,2,886.60,Paid,
+1132,Asha Reddy,asha.reddy131@example.com,2026-05-20,4,669.62,Paid,Chennai
+1250,Sana Reddy,sana.reddy249@example.com,2026-11-17,6,428.49,Paid,Mumbai
+1153,John Iyer,john.iyer152@example.com,2026-04-27,7,626.02,Pending,Mumbai
+1363,Sana Singh,sana.singh362@example.com,2026-04-27,7,2074.63,Paid,Bengaluru

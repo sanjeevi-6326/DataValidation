@@ -1,0 +1,21 @@
+{
+  "missing_required:order_id": 4,
+  "missing_required:amount": 15,
+  "missing_required:customer_email": 10,
+  "missing_required:order_date": 5,
+  "bad_date:order_date": 11,
+  "out_of_range:order_date": 7,
+  "bad_pattern:customer_email": 9,
+  "not_a_number:amount": 14,
+  "out_of_range:amount": 11,
+  "out_of_range:quantity": 9,
+  "not_allowed:status": 13,
+  "fix:whitespace_names": 40,
+  "fix:status_case_or_spaces": 20,
+  "fix:thousands_separator": 12,
+  "fix:second_date_format": 10,
+  "fix:optional_city_missing": 18,
+  "dropped_duplicates": 12,
+  "duplicate_key:order_id": 16,
+  "rows_in": 500
+}

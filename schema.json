@@ -1,0 +1,14 @@
+{
+  "name": "orders",
+  "key": ["order_id"],
+  "columns": {
+    "order_id":       {"type": "int",   "required": true, "min": 1},
+    "customer_name":  {"type": "text",  "required": false, "case": "title", "default": "Unknown"},
+    "customer_email": {"type": "text",  "required": true,  "case": "lower", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"},
+    "order_date":     {"type": "date",  "required": true,  "formats": ["%Y-%m-%d", "%d-%b-%Y"], "min": "2026-01-01", "max": "2026-12-31"},
+    "quantity":       {"type": "int",   "required": true,  "min": 1, "max": 100},
+    "amount":         {"type": "float", "required": true,  "min": 0.01, "max": 1000000},
+    "status":         {"type": "text",  "required": true,  "case": "title", "allowed": ["Paid", "Pending", "Refunded"]},
+    "city":           {"type": "text",  "required": false, "case": "title", "default": "Unknown"}
+  }
+}
